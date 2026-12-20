@@ -85,16 +85,6 @@ All systems in this repository were:
 
 by **Hitendrasinh Rathod**. Commit history and repository metadata provide verifiable evidence of sustained individual technical contribution.
 
----
-
-## Contact
-
-**Akshar AI Ltd**  
-Website: [https://aksharaiworks.com](https://aksharaiworks.com)  
-Email: hello@aksharaiworks.com  
-
----
-
 ## Disclaimer
 
 The software and documentation contained in this repository are provided for **professional review and assessment purposes only**. They do not constitute medical advice, clinical decision-making tools, or deployed healthcare products.
